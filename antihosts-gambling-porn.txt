@@ -1,5 +1,5 @@
 # Title: Anti gambling and porn by:Mr.K
-# DATE: 2026-12-27 00:59:13
+# DATE: 2026-12-29 03:55:19
 # This hosts lite from StevenBlack/hosts.
  
 0.0.0.0 0.oldgyhogola.com
@@ -25675,6 +25675,7 @@
 0.0.0.0 img.perfectxpic.com
 0.0.0.0 img.perfectxsexy.com
 0.0.0.0 img.persiankitty.com
+0.0.0.0 img.phimkk.blog
 0.0.0.0 img.phimkk.pro
 0.0.0.0 img.porn18videos.com
 0.0.0.0 img.pornaxo.com
@@ -29918,6 +29919,7 @@
 0.0.0.0 javsubindo.online
 0.0.0.0 javsubs.pro
 0.0.0.0 javsubtitle.co
+0.0.0.0 javsubviet.blog
 0.0.0.0 javsun.net
 0.0.0.0 javsxxx.com
 0.0.0.0 javtape.site
@@ -36154,6 +36156,7 @@
 0.0.0.0 mupdep.net
 0.0.0.0 muplon.com
 0.0.0.0 mupvl.org
+0.0.0.0 mupvn.co.uk
 0.0.0.0 mupxxx.net
 0.0.0.0 muriellecopper.camvideoz.club
 0.0.0.0 murrtube.net
@@ -38642,6 +38645,7 @@
 0.0.0.0 okvip.today
 0.0.0.0 okvip.win
 0.0.0.0 okvipcskh.com
+0.0.0.0 okviptop.bid
 0.0.0.0 okvipworldcup.com
 0.0.0.0 okwoodturners.net
 0.0.0.0 okxxx.cam
@@ -41670,8 +41674,6 @@
 0.0.0.0 pk5.net
 0.0.0.0 pkresurs-spb.ru
 0.0.0.0 pkwin1.com
-0.0.0.0 pl-oferta-1345-1267-1823-2793.sbs
-0.0.0.0 pl-oferta-1345-1803-1823-2793.sbs
 0.0.0.0 pl-oferta-8398-8273-8298-8298.sbs
 0.0.0.0 pl-oferta-kupteraz6654.sbs
 0.0.0.0 pl-oferta-playstation-5-slim.cfd
@@ -41701,13 +41703,11 @@
 0.0.0.0 pl-oferta201859.sbs
 0.0.0.0 pl-oferta204555.sbs
 0.0.0.0 pl-oferta217429.sbs
-0.0.0.0 pl-oferta271231.sbs
 0.0.0.0 pl-oferta275110.sbs
 0.0.0.0 pl-oferta293482.top
 0.0.0.0 pl-oferta37123.sbs
 0.0.0.0 pl-oferta374512.sbs
 0.0.0.0 pl-oferta37623.sbs
-0.0.0.0 pl-oferta38025.cfd
 0.0.0.0 pl-oferta4222880.icu
 0.0.0.0 pl-oferta43534.sbs
 0.0.0.0 pl-oferta440185.sbs
@@ -41730,17 +41730,13 @@
 0.0.0.0 pl-oferta7362897343.shop
 0.0.0.0 pl-oferta748349020.shop
 0.0.0.0 pl-oferta749201.sbs
-0.0.0.0 pl-oferta756121.sbs
 0.0.0.0 pl-oferta758395.sbs
 0.0.0.0 pl-oferta789638784.cfd
-0.0.0.0 pl-oferta812022.sbs
 0.0.0.0 pl-oferta819334.cfd
 0.0.0.0 pl-oferta821202.sbs
 0.0.0.0 pl-oferta821274.sbs
-0.0.0.0 pl-oferta823102.sbs
 0.0.0.0 pl-oferta829122.sbs
 0.0.0.0 pl-oferta84127.sbs
-0.0.0.0 pl-oferta842165.cfd
 0.0.0.0 pl-oferta847583.sbs
 0.0.0.0 pl-oferta872142.sbs
 0.0.0.0 pl-oferta874-kupteraz.cfd
@@ -41759,8 +41755,8 @@
 0.0.0.0 pl-oferta918962.icu
 0.0.0.0 pl-oferta9196037.icu
 0.0.0.0 pl-oferta919623.cfd
-0.0.0.0 pl-oferta954645.shop
 0.0.0.0 pl-oferta98186035.icu
+0.0.0.0 pl-ogloszenia247.icu
 0.0.0.0 pl-ogloszenie-23958362844345055473945049384.sbs
 0.0.0.0 pl-ogloszenie-239584362844345055473945049384.sbs
 0.0.0.0 pl-ogloszenie-2398344625438644345055473945049384.sbs
@@ -41934,6 +41930,7 @@
 0.0.0.0 play.iwin.bio
 0.0.0.0 play.lo88.live
 0.0.0.0 play.okvip.fun
+0.0.0.0 play.okviptop.bid
 0.0.0.0 play.ricwin.ing
 0.0.0.0 play.ricwin.moi
 0.0.0.0 play.ricwin.pw
@@ -49567,6 +49564,7 @@
 0.0.0.0 sexmoi88.net
 0.0.0.0 sexmoihay.pro
 0.0.0.0 sexmoilon.com
+0.0.0.0 sexmoinhat.vip
 0.0.0.0 sexmole.com
 0.0.0.0 sexmom.net
 0.0.0.0 sexmomsex.com
@@ -49601,6 +49599,7 @@
 0.0.0.0 sexmummy.com
 0.0.0.0 sexmup.pro
 0.0.0.0 sexmup18.net
+0.0.0.0 sexmup3x.cam
 0.0.0.0 sexmutant.adultism.org
 0.0.0.0 sexmutant.breakingporn.net
 0.0.0.0 sexmutant.chupando.org
@@ -49955,6 +49954,7 @@
 0.0.0.0 sextop1.bot
 0.0.0.0 sextop1.club
 0.0.0.0 sextop1.dev
+0.0.0.0 sextop1.fail
 0.0.0.0 sextop1.fun
 0.0.0.0 sextop1.group
 0.0.0.0 sextop1.info
@@ -58827,8 +58827,6 @@
 0.0.0.0 vintagexxxvideos.net
 0.0.0.0 vintagezz.com
 0.0.0.0 vintagporntube.com
-0.0.0.0 vinted.pl-oferta-1345-1267-1823-2793.sbs
-0.0.0.0 vinted.pl-oferta-1345-1803-1823-2793.sbs
 0.0.0.0 vinted.pl-oferta-3283-8415-3821.sbs
 0.0.0.0 vinted.pl-oferta-7308-8038-8038-8397.sbs
 0.0.0.0 vinted.pl-oferta-8208-8028-9028-8039.sbs
@@ -58847,7 +58845,6 @@
 0.0.0.0 vinted.pl-oferta194842.shop
 0.0.0.0 vinted.pl-oferta201859.sbs
 0.0.0.0 vinted.pl-oferta204555.sbs
-0.0.0.0 vinted.pl-oferta271231.sbs
 0.0.0.0 vinted.pl-oferta275110.sbs
 0.0.0.0 vinted.pl-oferta293482.top
 0.0.0.0 vinted.pl-oferta37123.sbs
@@ -58871,15 +58868,12 @@
 0.0.0.0 vinted.pl-oferta748294820.shop
 0.0.0.0 vinted.pl-oferta748349020.shop
 0.0.0.0 vinted.pl-oferta749201.sbs
-0.0.0.0 vinted.pl-oferta756121.sbs
 0.0.0.0 vinted.pl-oferta758395.sbs
 0.0.0.0 vinted.pl-oferta789638784.cfd
 0.0.0.0 vinted.pl-oferta802389426.sbs
-0.0.0.0 vinted.pl-oferta812022.sbs
 0.0.0.0 vinted.pl-oferta821202.sbs
 0.0.0.0 vinted.pl-oferta821274.sbs
 0.0.0.0 vinted.pl-oferta8219319391.sbs
-0.0.0.0 vinted.pl-oferta823102.sbs
 0.0.0.0 vinted.pl-oferta829122.sbs
 0.0.0.0 vinted.pl-oferta84127.sbs
 0.0.0.0 vinted.pl-oferta847583.sbs
@@ -58887,8 +58881,6 @@
 0.0.0.0 vinted.pl-oferta872142.sbs
 0.0.0.0 vinted.pl-oferta874-kupteraz.cfd
 0.0.0.0 vinted.pl-oferta892167856.sbs
-0.0.0.0 vinted.pl-oferta90230982390.cfd
-0.0.0.0 vinted.pl-oferta954645.shop
 0.0.0.0 vinted.pl-ogloszenie-239583625844345055473945049384.sbs
 0.0.0.0 vinted.pl-ogloszenie-2395836284059347395049384.sbs
 0.0.0.0 vinted.pl-ogloszenie-23958362844345055473945049384.sbs
@@ -59331,6 +59323,7 @@
 0.0.0.0 vlxxhot.net
 0.0.0.0 vlxxi.com
 0.0.0.0 vlxxmax.com
+0.0.0.0 vlxxnicehd.blog
 0.0.0.0 vlxxok.com
 0.0.0.0 vlxxphim.tv
 0.0.0.0 vlxxs.net
@@ -71546,8 +71539,6 @@
 0.0.0.0 www.pixroute.com
 0.0.0.0 www.pixytube.com
 0.0.0.0 www.pk5.net
-0.0.0.0 www.pl-oferta-1345-1267-1823-2793.sbs
-0.0.0.0 www.pl-oferta-1345-1803-1823-2793.sbs
 0.0.0.0 www.pl-oferta-8398-8273-8298-8298.sbs
 0.0.0.0 www.pl-oferta-kupteraz6654.sbs
 0.0.0.0 www.pl-oferta-playstation-5-slim.cfd
@@ -71577,13 +71568,11 @@
 0.0.0.0 www.pl-oferta201859.sbs
 0.0.0.0 www.pl-oferta204555.sbs
 0.0.0.0 www.pl-oferta217429.sbs
-0.0.0.0 www.pl-oferta271231.sbs
 0.0.0.0 www.pl-oferta275110.sbs
 0.0.0.0 www.pl-oferta293482.top
 0.0.0.0 www.pl-oferta37123.sbs
 0.0.0.0 www.pl-oferta374512.sbs
 0.0.0.0 www.pl-oferta37623.sbs
-0.0.0.0 www.pl-oferta38025.cfd
 0.0.0.0 www.pl-oferta4222880.icu
 0.0.0.0 www.pl-oferta43534.sbs
 0.0.0.0 www.pl-oferta440185.sbs
@@ -71606,17 +71595,13 @@
 0.0.0.0 www.pl-oferta7362897343.shop
 0.0.0.0 www.pl-oferta748349020.shop
 0.0.0.0 www.pl-oferta749201.sbs
-0.0.0.0 www.pl-oferta756121.sbs
 0.0.0.0 www.pl-oferta758395.sbs
 0.0.0.0 www.pl-oferta789638784.cfd
-0.0.0.0 www.pl-oferta812022.sbs
 0.0.0.0 www.pl-oferta819334.cfd
 0.0.0.0 www.pl-oferta821202.sbs
 0.0.0.0 www.pl-oferta821274.sbs
-0.0.0.0 www.pl-oferta823102.sbs
 0.0.0.0 www.pl-oferta829122.sbs
 0.0.0.0 www.pl-oferta84127.sbs
-0.0.0.0 www.pl-oferta842165.cfd
 0.0.0.0 www.pl-oferta847583.sbs
 0.0.0.0 www.pl-oferta872142.sbs
 0.0.0.0 www.pl-oferta874-kupteraz.cfd
@@ -71635,8 +71620,8 @@
 0.0.0.0 www.pl-oferta918962.icu
 0.0.0.0 www.pl-oferta9196037.icu
 0.0.0.0 www.pl-oferta919623.cfd
-0.0.0.0 www.pl-oferta954645.shop
 0.0.0.0 www.pl-oferta98186035.icu
+0.0.0.0 www.pl-ogloszenia247.icu
 0.0.0.0 www.pl-ogloszenie-23958362844345055473945049384.sbs
 0.0.0.0 www.pl-ogloszenie-239584362844345055473945049384.sbs
 0.0.0.0 www.pl-ogloszenie-2398344625438644345055473945049384.sbs
@@ -76237,8 +76222,6 @@
 0.0.0.0 www.vintagexxxvideos.com
 0.0.0.0 www.vintagia.net
 0.0.0.0 www.vintagporntube.com
-0.0.0.0 www.vinted.pl-oferta-1345-1267-1823-2793.sbs
-0.0.0.0 www.vinted.pl-oferta-1345-1803-1823-2793.sbs
 0.0.0.0 www.vinted.pl-oferta-3283-8415-3821.sbs
 0.0.0.0 www.vinted.pl-oferta-7308-8038-8038-8397.sbs
 0.0.0.0 www.vinted.pl-oferta-8208-8028-9028-8039.sbs
@@ -76257,7 +76240,6 @@
 0.0.0.0 www.vinted.pl-oferta194842.shop
 0.0.0.0 www.vinted.pl-oferta201859.sbs
 0.0.0.0 www.vinted.pl-oferta204555.sbs
-0.0.0.0 www.vinted.pl-oferta271231.sbs
 0.0.0.0 www.vinted.pl-oferta275110.sbs
 0.0.0.0 www.vinted.pl-oferta293482.top
 0.0.0.0 www.vinted.pl-oferta37123.sbs
@@ -76281,15 +76263,12 @@
 0.0.0.0 www.vinted.pl-oferta748294820.shop
 0.0.0.0 www.vinted.pl-oferta748349020.shop
 0.0.0.0 www.vinted.pl-oferta749201.sbs
-0.0.0.0 www.vinted.pl-oferta756121.sbs
 0.0.0.0 www.vinted.pl-oferta758395.sbs
 0.0.0.0 www.vinted.pl-oferta789638784.cfd
 0.0.0.0 www.vinted.pl-oferta802389426.sbs
-0.0.0.0 www.vinted.pl-oferta812022.sbs
 0.0.0.0 www.vinted.pl-oferta821202.sbs
 0.0.0.0 www.vinted.pl-oferta821274.sbs
 0.0.0.0 www.vinted.pl-oferta8219319391.sbs
-0.0.0.0 www.vinted.pl-oferta823102.sbs
 0.0.0.0 www.vinted.pl-oferta829122.sbs
 0.0.0.0 www.vinted.pl-oferta84127.sbs
 0.0.0.0 www.vinted.pl-oferta847583.sbs
@@ -76297,8 +76276,6 @@
 0.0.0.0 www.vinted.pl-oferta872142.sbs
 0.0.0.0 www.vinted.pl-oferta874-kupteraz.cfd
 0.0.0.0 www.vinted.pl-oferta892167856.sbs
-0.0.0.0 www.vinted.pl-oferta90230982390.cfd
-0.0.0.0 www.vinted.pl-oferta954645.shop
 0.0.0.0 www.vinted.pl-ogloszenie-239583625844345055473945049384.sbs
 0.0.0.0 www.vinted.pl-ogloszenie-2395836284059347395049384.sbs
 0.0.0.0 www.vinted.pl-ogloszenie-23958362844345055473945049384.sbs
@@ -78541,6 +78518,7 @@
 0.0.0.0 x.gay-porevo.mobi
 0.0.0.0 x.ijavhd.com
 0.0.0.0 x.javhd.co.uk
+0.0.0.0 x.mupvn.co.uk
 0.0.0.0 x.nude-moon.fun
 0.0.0.0 x.onlinetube.tv
 0.0.0.0 x.phim18z.co.uk
@@ -82069,6 +82047,7 @@
 0.0.0.0 xxxviejitas.com
 0.0.0.0 xxxvierge.com
 0.0.0.0 xxxviet.io
+0.0.0.0 xxxviet.one
 0.0.0.0 xxxviet.pro
 0.0.0.0 xxxviews.com
 0.0.0.0 xxxviiijmp.com
