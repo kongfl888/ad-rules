@@ -1,4 +1,4 @@
-! ----Updatetime: 2025-05-15 21:40:38 by:Mr.K----
+! ----Updatetime: 2026-12-30 02:05:37 by:Mr.K----
 ! Modified from xinggsf,hacamer.Thanks
 ada.baidu.com
 ||dup.baidustatic.com/
@@ -180,6 +180,8 @@ zongheng.com###zh_ab_rb,#sumcard_flag,#gameFTip
 ||www.zongheng.com/zhda/zhda.html
 */zongheng_chat_loader
 chuangshi.qq.com##.topbanner,.mainbox>div.adv,div.jpBanner.fr,.banner_index,.main_banner,#advert
+suduguu.com##.gg
+||washai.net/ad/
 ||img16.diyifanwen.com
 gushiwen.cn###threeWeixin2
 ||yijiuningyia.gushiwen.org
@@ -884,7 +886,9 @@ pageMediaControl*$script
 ||file.myqcloud.com/yuewen/game/images/$image,domain=qidian.com
 ||static.zongheng.com/*/ad$script
 ||static.zongheng.com/upload/recommend/game/201$image
-||hjwzw.com/js/n$script
+||www.suduguu.com/config/$script
+||biquge7.top^$third-party
+||static.cloudflareinsights.com/beacon.$script
 ||www.chnmoney.com/skin/$script
 ||cmsjs.eastmoney.com/$subdocument
 ||fund.eastmoney.com/trade/Hot_$subdocument

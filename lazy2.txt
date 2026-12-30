@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Lazy Created by MrK
-! Version: 2025-05-15 21:40:38
+! Version: 2026-12-30 02:05:37
 ! Expires: 12 Hours
 ! Modified from xinggsf,hacamer.Thanks
 @@||bdstatic.com/static/common/widget/ui/admanager/$script,domain=image.baidu.com
@@ -321,8 +321,14 @@ zongheng.com###zh_ab_rb,#sumcard_flag,#gameFTip
 ||static.zongheng.com/upload/recommend/game/201$image
 */zongheng_chat_loader
 chuangshi.qq.com##.topbanner,.mainbox>div.adv,div.jpBanner.fr,.banner_index,.main_banner,#advert
-||hjwzw.com/js/n$script
-||www.tianyabooks.com/$script,inline-script
+suduguu.com##.gg
+suduguu.com##+js(set, nocopy, noopFunc)
+||www.suduguu.com/config/$script
+||biquge7.top^$third-party
+||static.cloudflareinsights.com/beacon.$script
+|https://$third-party,script,domain=washai.net|suduguu.com
+book.washai.net##+js(set, __novelAdClickRuntime, 1)
+||washai.net/ad/
 ||img16.diyifanwen.com
 gushiwen.cn###threeWeixin2
 ||gushiwen.cn/getTicket.aspx^$xhr
