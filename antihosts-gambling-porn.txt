@@ -1,5 +1,5 @@
 # Title: Anti gambling and porn by:Mr.K
-# DATE: 2026-12-31 01:51:43
+# DATE: 2027-01-01 02:00:35
 # This hosts lite from StevenBlack/hosts.
  
 0.0.0.0 0.oldgyhogola.com
@@ -41745,6 +41745,7 @@
 0.0.0.0 pl-oferta918962.icu
 0.0.0.0 pl-oferta9196037.icu
 0.0.0.0 pl-oferta919623.cfd
+0.0.0.0 pl-oferta9230633.icu
 0.0.0.0 pl-oferta98186035.icu
 0.0.0.0 pl-ogloszenia247.icu
 0.0.0.0 pl-ogloszenie-23958362844345055473945049384.sbs
@@ -71589,6 +71590,7 @@
 0.0.0.0 www.pl-oferta918962.icu
 0.0.0.0 www.pl-oferta9196037.icu
 0.0.0.0 www.pl-oferta919623.cfd
+0.0.0.0 www.pl-oferta9230633.icu
 0.0.0.0 www.pl-oferta98186035.icu
 0.0.0.0 www.pl-ogloszenia247.icu
 0.0.0.0 www.pl-ogloszenie-23958362844345055473945049384.sbs
